@@ -42,7 +42,7 @@
 ---
 
 ## 📄 **Resume:**  
-[Click here to view my resume](https://drive.google.com/file/d/1RoZgIrM3dtKvTzA8c5jGChDDupxm9i5C/view?usp=sharing)  
+[Click here to view my resume](https://drive.google.com/file/d/1WNh1hbHz9zWmhFgFCDgEEpoa_BE248NK/view?usp=drive_link)  
 
 ---
 
