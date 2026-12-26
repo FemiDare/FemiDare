@@ -33,6 +33,9 @@
 ---
 
 ## 📜 **Certifications:**
+- 🛡️ [**Microsoft Certified: Security Operations Analyst Associate**](https://learn.microsoft.com/api/credentials/share/en-us/OluwafemiDareode-4778/AA29849FFB0748F0?sharingId=AB1B34B8DD8724B3)
+- 🛡️ [**CompTIA Security+**](https://www.credly.com/badges/a1122ea8-1ead-44c7-aa43-69a12b3fd1ee/public_url)
+- 🛡️ [**Microsoft Certified: Azure Administrator Associate**](https://learn.microsoft.com/api/credentials/share/en-us/OluwafemiDareode-4778/6E964A601FA5BED4?sharingId=AB1B34B8DD8724B3)
 - 🛡️ [**ISC2 Certified in Cybersecurity**](https://www.credly.com/badges/b354f61e-66e8-4a46-832a-55a1ec4720a0/linked_in_profile)  
 - 🔍 [**Microsoft Certified: Azure Fundamentals**](https://learn.microsoft.com/en-us/users/oluwafemidareode-4778/credentials/3aff2460a86c0836?ref=https%3A%2F%2Fwww.linkedin.com%2F)
 - 💻 [**Microsoft Certified: Security, Compliance, and Identity Fundamentals**](https://learn.microsoft.com/en-us/users/oluwafemidareode-4778/credentials/8cf0ad2c3ccfb420?ref=https%3A%2F%2Fwww.linkedin.com%2F)
