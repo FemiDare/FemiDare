@@ -51,5 +51,5 @@
 ---
 
 ## 🌐 **Connect with Me:**
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](www.linkedin.com/in/oluwafemi-dare-ode-95168244)  
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oluwafemi-dare-ode-95168244/)
  
