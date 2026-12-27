@@ -172,10 +172,10 @@ My portfolio showcases my ongoing practical development in defensive cybersecuri
 
 A growing collection of practical cybersecurity projects focused on defensive security operations, threat detection, security monitoring and incident investigation within controlled lab environments.
 
-### 01 | Microsoft Sentinel SOC Lab
+### 01 | [Microsoft Sentinel SOC Lab](https://github.com/FemiDare/Microsoft-Sentinel-Soc-Lab)
 
 **Security Monitoring & Detection Engineering**  
-<img alt="In development" src="https://img.shields.io/badge/In%20development-B7791F?style=flat-square">
+<img alt="Published" src="https://img.shields.io/badge/Published-238636?style=flat-square">
 
 A hands-on security operations lab focused on centralized log collection, security monitoring, threat detection and incident investigation using Microsoft Sentinel.
 
