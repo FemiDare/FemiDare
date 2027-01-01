@@ -191,23 +191,26 @@ A hands-on security operations lab focused on centralized log collection, securi
 
 **Technologies:** Microsoft Sentinel · Azure Arc · KQL · Linux · Azure Monitor
 
-### 02 | Wazuh SIEM & Endpoint Detection
+### 02 | [Wazuh SIEM & Endpoint Threat Detection Lab](https://github.com/FemiDare/Wazuh-SOC-Detection-Lab)
 
-**Endpoint Security & Threat Monitoring**  
-<img alt="Planned" src="https://img.shields.io/badge/Planned-64748B?style=flat-square">
+**Endpoint Security & Detection Engineering**  
+<img alt="Published" src="https://img.shields.io/badge/Published-238636?style=flat-square">
 
-A defensive security lab designed to demonstrate endpoint monitoring, security event collection and detection of suspicious activities.
+A hands-on defensive cybersecurity lab demonstrating endpoint security monitoring, custom detection engineering, threat hunting, security event correlation and structured SOC investigations.
 
-**Planned project scope**
+**Project scope**
 
-- Wazuh SIEM deployment
-- Windows and Linux endpoint integration
-- File integrity monitoring
-- Authentication event monitoring
-- Security alert analysis
-- Detection validation and documentation
+- Wazuh SIEM deployment and configuration
+- Windows and Linux agent integration
+- Sysmon and PowerShell Script Block Logging
+- Custom Sigma detection rules
+- Positive and negative detection control testing
+- MITRE ATT&CK-aligned detection scenarios
+- Threat hunting using DQL and OpenSearch Query DSL
+- Security event correlation and SOC investigations
+- Technical troubleshooting and evidence sanitization
 
-**Technologies:** Wazuh · Windows · Linux · VirtualBox
+**Technologies:** Wazuh · Windows · Linux · Sysmon · PowerShell · Sigma · OpenSearch · VirtualBox · MITRE ATT&CK
 
 ### 03 | Incident Response & Threat Investigation
 
