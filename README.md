@@ -212,24 +212,24 @@ A hands-on defensive cybersecurity lab demonstrating endpoint security monitorin
 
 **Technologies:** Wazuh · Windows · Linux · Sysmon · PowerShell · Sigma · OpenSearch · VirtualBox · MITRE ATT&CK
 
-### 03 | Incident Response & Threat Investigation
+### 03 | [Cybersecurity Incident Response & Network Forensics Lab](https://github.com/FemiDare/Cybersecurity-Incident-Response-Lab)
 
 **Blue Team Investigation & Analysis**  
-<img alt="Planned" src="https://img.shields.io/badge/Planned-64748B?style=flat-square">
+<img alt="Published" src="https://img.shields.io/badge/Published-238636?style=flat-square">
 
-A collection of simulated security investigations demonstrating structured incident analysis, evidence correlation and professional security reporting.
+A hands-on Windows incident response and network forensics lab documenting two completed benign investigations: synthetic phishing triage and PowerShell endpoint activity, and HTTP network traffic analysis with host telemetry correlation.
 
-**Planned project scope**
+**Project scope**
 
-- Phishing email investigation
-- Suspicious PowerShell activity analysis
-- Compromised account investigation
-- Windows security event investigation
-- Network traffic and packet analysis
-- Indicators of Compromise analysis
-- Incident timelines and SOC investigation reports
+- Synthetic phishing email triage and indicator analysis
+- Windows endpoint forensics using Sysmon and PowerShell Script Block Logging
+- Wireshark and TShark analysis of loopback HTTP transactions and TCP flags
+- Multi-source event correlation and UTC timeline reconstruction
+- SHA-256 evidence preservation and source-artifact reconciliation
+- Sanitized investigation evidence, incident reports and MITRE ATT&CK mapping
+- Read-only repository evidence verification with Python
 
-**Technologies:** Wireshark · Windows Event Logs · PowerShell · MITRE ATT&CK
+**Technologies:** Windows · Sysmon · PowerShell · Wireshark · TShark · Npcap · Python · VirtualBox · MITRE ATT&CK
 
 ---
 
